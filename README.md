@@ -29,7 +29,7 @@ npx create-expo-app@latest
 > By bare-minimum template:
 > ```
 > npx create-expo-app@latest --template bare-minimum
-> 
+> ```
 > By tab template:
 > ```
 > npx create-expo-app@latest --template tab
