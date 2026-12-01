@@ -1,7 +1,6 @@
 # This is a practice repository for preparation of Application Development 2
 
 All of this are written by yours truly, without using AI agents to write code. The goal of this project repository is to learn how to develop a mobile application using React Native and Expo Go as development server preview.
-
 <br>
 
 ## This are the following commands to use when initiating a project
@@ -24,12 +23,13 @@ npx create-expo-app@latest
 >
 > ```
 > npx create-expo-app@latest --template blank
->```
+> ```
 >
 > By blank typescript template:
+>
 > ```
 > npx create-expo-app@latest --template blank-typescript
->```
+> ```
 >
 > By bare-minimum template:
 >
@@ -56,4 +56,4 @@ npx create-expo-app@latest
 
 #### As of the moment, this is the progress of my practice.
 
-<img src="public/screenshot-1201-2026-1.jpg" alt="screenshot of the app" width="300" height="800">
+<img src="public/screenshots/screenshot-1201-2026-1.jpg" alt="screenshot of the app" width="300" height="800">
