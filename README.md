@@ -55,4 +55,4 @@ npx create-expo-app@latest
 
 #### As of the moment, this is the progress of my practice.
 
-<img src="public/screenshot-1201-2026-1.jpg" alt="screenshot of the app" width="300" height="200">
+<img src="public/screenshot-1201-2026-1.jpg" alt="screenshot of the app" width="300" height="800">
