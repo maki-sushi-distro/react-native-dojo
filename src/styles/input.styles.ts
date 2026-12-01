@@ -26,6 +26,9 @@ export const styles = StyleSheet.create({
     backgroundColor: "#FFFDEB",
   },
   bottomSection: {
+    flex: 1,
+    position: "relative",
+    marginTop: 50,
     justifyContent: "center",
     alignItems: "center",
   },
@@ -52,5 +55,42 @@ export const styles = StyleSheet.create({
   lowerImage: {
     width: 400,
     aspectRatio: 1.5,
+  },
+  actions: {
+    alignItems: "center",
+    marginTop: 10,
+  },
+
+  buttonOverlay: {
+    position: "absolute",
+    top: 0,
+    left: 0,
+    right: 0,
+    alignItems: "center",
+    gap: 12,
+  },
+  buttonStart: {
+    padding: 2,
+    backgroundColor: "#A71211",
+    width: 250,
+    height: 65,
+    borderRadius: 20,
+    justifyContent: "center",
+    alignItems: "center",
+  },
+  buttonStartText: {
+    color: "#ffffff",
+  },
+
+  buttonContinue: {
+    padding: 2,
+    backgroundColor: "#fffbed",
+    width: 250,
+    height: 65,
+    borderRadius: 20,
+    borderColor: "#561010",
+    borderWidth: 2,
+    justifyContent: "center",
+    alignItems: "center",
   },
 });

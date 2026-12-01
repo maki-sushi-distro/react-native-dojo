@@ -56,4 +56,8 @@ npx create-expo-app@latest
 
 #### As of the moment, this is the progress of my practice.
 
-<img src="public/screenshots/screenshot-1201-2026-1.jpg" alt="screenshot of the app" width="300" height="800">
+> 08:23 - This is the update
+> <img src="public/screenshots/screenshot-1201-2026-1.jpg" alt="screenshot of the app" width="300" height="800">
+>
+> 11:29 - This is the update
+> <img src="public/screenshots/screenshot-1201-2026-2.png" alt="screenshot of the app" width="300" height="800">
