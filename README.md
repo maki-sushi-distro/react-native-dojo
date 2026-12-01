@@ -24,11 +24,12 @@ npx create-expo-app@latest
 >
 > ```
 > npx create-expo-app@latest --template blank
+>```
 >
 > By blank typescript template:
 > ```
->
 > npx create-expo-app@latest --template blank-typescript
+>```
 >
 > By bare-minimum template:
 >
